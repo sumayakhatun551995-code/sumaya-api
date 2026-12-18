@@ -1,0 +1,1 @@
+{"description":"Sumaya Jannat's own API for captions, hooks, hashtags and post ideas","license":"MIT","main":"server.js","name":"sumaya-api","scripts":{"start":"node server.js"},"version":"1.0.0"}
